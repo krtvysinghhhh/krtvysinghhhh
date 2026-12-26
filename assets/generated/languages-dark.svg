@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="172" viewBox="0 0 860 172" role="img" aria-label="Language distribution across Mars, Fleon, Hawk, Esprit">
 <rect width="860" height="172" fill="#0f1115" rx="10"/>
 <text x="24" y="28" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#8a8680">Language distribution (Mars · Fleon · Hawk · Esprit)</text>
-<rect x="24.00" y="52" width="454.48" height="14" fill="#F05138"><title>Swift: 604839 bytes (55.97%)</title></rect>
-<rect x="478.48" y="52" width="286.60" height="14" fill="#dea584"><title>Rust: 381414 bytes (35.30%)</title></rect>
-<rect x="765.08" y="52" width="47.06" height="14" fill="#3572A5"><title>Python: 62634 bytes (5.80%)</title></rect>
-<rect x="812.14" y="52" width="11.98" height="14" fill="#89e051"><title>Shell: 15939 bytes (1.47%)</title></rect>
-<rect x="824.12" y="52" width="3.56" height="14" fill="#f1e05a"><title>JavaScript: 4743 bytes (0.44%)</title></rect>
-<rect x="827.68" y="52" width="3.39" height="14" fill="#012456"><title>PowerShell: 4516 bytes (0.42%)</title></rect>
-<rect x="831.07" y="52" width="2.96" height="14" fill="#555555"><title>C: 3938 bytes (0.36%)</title></rect>
-<rect x="834.03" y="52" width="1.97" height="14" fill="hsl(154, 25%, 55%)"><title>Other: 2619 bytes (0.24%)</title></rect>
+<rect x="24.00" y="52" width="385.29" height="14" fill="#F05138"><title>Swift: 858396 bytes (47.45%)</title></rect>
+<rect x="409.29" y="52" width="345.11" height="14" fill="#dea584"><title>Rust: 768886 bytes (42.50%)</title></rect>
+<rect x="754.40" y="52" width="62.98" height="14" fill="#3572A5"><title>Python: 140315 bytes (7.76%)</title></rect>
+<rect x="817.38" y="52" width="11.08" height="14" fill="#89e051"><title>Shell: 24691 bytes (1.36%)</title></rect>
+<rect x="828.46" y="52" width="2.21" height="14" fill="#555555"><title>C: 4920 bytes (0.27%)</title></rect>
+<rect x="830.67" y="52" width="2.13" height="14" fill="#f1e05a"><title>JavaScript: 4743 bytes (0.26%)</title></rect>
+<rect x="832.80" y="52" width="2.03" height="14" fill="#012456"><title>PowerShell: 4516 bytes (0.25%)</title></rect>
+<rect x="834.82" y="52" width="1.18" height="14" fill="hsl(154, 25%, 55%)"><title>Other: 2619 bytes (0.14%)</title></rect>
 <rect x="24" y="52" width="812" height="14" fill="none" stroke="#2a2f36" rx="3"/>
 <circle cx="29.0" cy="92.0" r="4.5" fill="#F05138"/>
-<text x="38.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Swift <tspan fill="#8a8680">56.0%</tspan></text>
+<text x="38.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Swift <tspan fill="#8a8680">47.4%</tspan></text>
 <circle cx="232.0" cy="92.0" r="4.5" fill="#dea584"/>
-<text x="241.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Rust <tspan fill="#8a8680">35.3%</tspan></text>
+<text x="241.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Rust <tspan fill="#8a8680">42.5%</tspan></text>
 <circle cx="435.0" cy="92.0" r="4.5" fill="#3572A5"/>
-<text x="444.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Python <tspan fill="#8a8680">5.8%</tspan></text>
+<text x="444.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Python <tspan fill="#8a8680">7.8%</tspan></text>
 <circle cx="638.0" cy="92.0" r="4.5" fill="#89e051"/>
-<text x="647.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Shell <tspan fill="#8a8680">1.5%</tspan></text>
-<circle cx="29.0" cy="112.0" r="4.5" fill="#f1e05a"/>
-<text x="38.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">JavaScript <tspan fill="#8a8680">0.4%</tspan></text>
-<circle cx="232.0" cy="112.0" r="4.5" fill="#012456"/>
-<text x="241.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">PowerShell <tspan fill="#8a8680">0.4%</tspan></text>
-<circle cx="435.0" cy="112.0" r="4.5" fill="#555555"/>
-<text x="444.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">C <tspan fill="#8a8680">0.4%</tspan></text>
+<text x="647.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Shell <tspan fill="#8a8680">1.4%</tspan></text>
+<circle cx="29.0" cy="112.0" r="4.5" fill="#555555"/>
+<text x="38.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">C <tspan fill="#8a8680">0.3%</tspan></text>
+<circle cx="232.0" cy="112.0" r="4.5" fill="#f1e05a"/>
+<text x="241.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">JavaScript <tspan fill="#8a8680">0.3%</tspan></text>
+<circle cx="435.0" cy="112.0" r="4.5" fill="#012456"/>
+<text x="444.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">PowerShell <tspan fill="#8a8680">0.2%</tspan></text>
 <circle cx="638.0" cy="112.0" r="4.5" fill="hsl(154, 25%, 55%)"/>
-<text x="647.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Other <tspan fill="#8a8680">0.2%</tspan></text>
+<text x="647.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Other <tspan fill="#8a8680">0.1%</tspan></text>
 </svg>

@@ -29,12 +29,12 @@ Systems programming · AI infrastructure · Native software
   <img alt="Language distribution across Mars, Fleon, Hawk, and Esprit" src="assets/generated/languages-light.svg">
 </picture>
 
-Aggregate (Mars, Fleon, Hawk, Esprit): Swift 56.0% · Rust 35.3% · Python 5.8% · Shell 1.5% · JavaScript 0.4%
+Aggregate (Mars, Fleon, Hawk, Esprit): Swift 47.4% · Rust 42.5% · Python 7.8% · Shell 1.4% · C 0.3%
 
 <details>
 <summary>Per project</summary>
 
-- **Mars**: Python 100%
+- **Mars**: Rust 53%, Swift 35%, Python 11%
 - **Fleon**: Rust 62%, Python 33%, JavaScript 3%
 - **Hawk**: Swift 98%, Shell 2%
 - **Esprit**: Rust 95%, Shell 2%, PowerShell 2%
@@ -46,5 +46,5 @@ Aggregate (Mars, Fleon, Hawk, Esprit): Swift 56.0% · Rust 35.3% · Python 5.8% 
 - Contribution and language visuals are generated from GitHub API data.
 - Language totals use GitHub repository language bytes for the four projects above.
 - GitHub language stats can lag after a default-branch change; values shown are API-sourced.
-- Last refresh: 2026-12-26 06:15 UTC
+- Last refresh: 2026-12-26 13:26 UTC
 
