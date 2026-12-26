@@ -1,23 +1,50 @@
 # Kartavya Singh
 
-Building AI infrastructure, programming languages, and native software systems.
+Building systems, exploring intelligence.
 
-## Current focus
+Systems programming · AI infrastructure · Native software
 
-- **[Mars](https://github.com/krtvysinghhhh/Mars)** — Native, local-first AI workspace for Apple Silicon. Rust core, SwiftUI interface, encrypted local storage, and explicit local/cloud model routing.
-- **[Fleon](https://github.com/krtvysinghhhh/Fleon)** — Experimental programming language and compiler. Typed IR, native executables, and WebAssembly output.
+## Projects
 
-## Areas
+| Project | Description | Primary stack | Status |
+| --- | --- | --- | --- |
+| [Mars](https://github.com/krtvysinghhhh/Mars) | Native AI workspace and inference infrastructure. | Rust, Swift | active |
+| [Fleon](https://github.com/krtvysinghhhh/Fleon) | Programming language and compiler toolchain. | Rust, C, Python tooling | active |
+| [Hawk](https://github.com/krtvysinghhhh/Hawk) | Native music playback and streaming for Apple platforms. | Swift, SwiftUI | release v1.4.0-build.7 |
+| [Esprit](https://github.com/krtvysinghhhh/Esprit) | Local-first developer workspace and intelligence infrastructure. | Rust | release v0.1.0 |
 
-Systems programming, compiler design, local AI inference, macOS-native interfaces, and privacy-preserving developer tools.
+## Activity
 
-## Selected work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/activity-light.svg">
+  <img alt="Contribution activity for the last 12 months" src="assets/generated/activity-light.svg">
+</picture>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Mars](https://github.com/krtvysinghhhh/Mars) | Offline-first AI workspace with a Rust core and native macOS app | Rust, SwiftUI, SQLCipher, llama.cpp |
-| [Fleon](https://github.com/krtvysinghhhh/Fleon) | Language/compiler with typed IR, native and Wasm backends | Rust, C backend, WebAssembly, Python tooling |
+## Language distribution
 
-## Contact
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/languages-light.svg">
+  <img alt="Language distribution across Mars, Fleon, Hawk, and Esprit" src="assets/generated/languages-light.svg">
+</picture>
 
-- GitHub: [@krtvysinghhhh](https://github.com/krtvysinghhhh)
+Aggregate (Mars, Fleon, Hawk, Esprit): Swift 56.0% · Rust 35.3% · Python 5.8% · Shell 1.5% · JavaScript 0.4%
+
+<details>
+<summary>Per project</summary>
+
+- **Mars**: Python 100%
+- **Fleon**: Rust 62%, Python 33%, JavaScript 3%
+- **Hawk**: Swift 98%, Shell 2%
+- **Esprit**: Rust 95%, Shell 2%, PowerShell 2%
+
+</details>
+
+## Notes
+
+- Contribution and language visuals are generated from GitHub API data.
+- Language totals use GitHub repository language bytes for the four projects above.
+- GitHub language stats can lag after a default-branch change; values shown are API-sourced.
+- Last refresh: 2026-12-26 06:14 UTC
+

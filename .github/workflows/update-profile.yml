@@ -1,0 +1,51 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate profile assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_profile.py
+
+      - name: Validate generated assets
+        run: |
+          for f in assets/generated/activity-dark.svg assets/generated/activity-light.svg assets/generated/languages-dark.svg assets/generated/languages-light.svg; do
+            test -s "$f"
+            grep -q "<svg" "$f"
+          done
+          test -s README.md
+
+      - name: Commit changes if needed
+        run: |
+          if git diff --quiet -- README.md assets/generated; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/generated
+          git commit -m "chore: refresh profile data"
+          git push
