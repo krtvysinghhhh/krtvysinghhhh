@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="60" viewBox="0 0 336 60" role="img" aria-label="Kartavya Singh">
+  <defs>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#783751"/>
+      <stop offset="1" stop-color="#eb8863"/>
+    </linearGradient>
+  </defs>
+  <path d="M3 32a19 19 0 0 1 38 0Z" fill="url(#sun)"/>
+  <path d="M1 36h42m-35 5h28m-21 5h14" stroke="#eb8863" stroke-width="2" stroke-linecap="round"/>
+  <text x="58" y="42" fill="#322530" font-family="Georgia, 'Times New Roman', serif" font-size="39" letter-spacing="-1">Kartavya <tspan font-style="italic">Singh</tspan></text>
+</svg>

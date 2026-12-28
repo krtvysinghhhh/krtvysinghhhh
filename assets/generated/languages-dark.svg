@@ -1,29 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="172" viewBox="0 0 860 172" role="img" aria-label="Language distribution across Mars, Fleon, Hawk, Esprit">
-<rect width="860" height="172" fill="#0f1115" rx="10"/>
-<text x="24" y="28" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#8a8680">Language distribution (Mars · Fleon · Hawk · Esprit)</text>
-<rect x="24.00" y="52" width="385.14" height="14" fill="#F05138"><title>Swift: 962956 bytes (47.43%)</title></rect>
-<rect x="409.14" y="52" width="343.12" height="14" fill="#dea584"><title>Rust: 857904 bytes (42.26%)</title></rect>
-<rect x="752.26" y="52" width="65.48" height="14" fill="#3572A5"><title>Python: 163722 bytes (8.06%)</title></rect>
-<rect x="817.74" y="52" width="11.54" height="14" fill="#89e051"><title>Shell: 28865 bytes (1.42%)</title></rect>
-<rect x="829.28" y="52" width="1.97" height="14" fill="#555555"><title>C: 4920 bytes (0.24%)</title></rect>
-<rect x="831.25" y="52" width="1.90" height="14" fill="#f1e05a"><title>JavaScript: 4743 bytes (0.23%)</title></rect>
-<rect x="833.15" y="52" width="1.81" height="14" fill="#012456"><title>PowerShell: 4516 bytes (0.22%)</title></rect>
-<rect x="834.95" y="52" width="1.05" height="14" fill="hsl(154, 25%, 55%)"><title>Other: 2619 bytes (0.13%)</title></rect>
-<rect x="24" y="52" width="812" height="14" fill="none" stroke="#2a2f36" rx="3"/>
-<circle cx="29.0" cy="92.0" r="4.5" fill="#F05138"/>
-<text x="38.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Swift <tspan fill="#8a8680">47.4%</tspan></text>
-<circle cx="232.0" cy="92.0" r="4.5" fill="#dea584"/>
-<text x="241.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Rust <tspan fill="#8a8680">42.3%</tspan></text>
-<circle cx="435.0" cy="92.0" r="4.5" fill="#3572A5"/>
-<text x="444.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Python <tspan fill="#8a8680">8.1%</tspan></text>
-<circle cx="638.0" cy="92.0" r="4.5" fill="#89e051"/>
-<text x="647.0" y="96" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Shell <tspan fill="#8a8680">1.4%</tspan></text>
-<circle cx="29.0" cy="112.0" r="4.5" fill="#555555"/>
-<text x="38.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">C <tspan fill="#8a8680">0.2%</tspan></text>
-<circle cx="232.0" cy="112.0" r="4.5" fill="#f1e05a"/>
-<text x="241.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">JavaScript <tspan fill="#8a8680">0.2%</tspan></text>
-<circle cx="435.0" cy="112.0" r="4.5" fill="#012456"/>
-<text x="444.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">PowerShell <tspan fill="#8a8680">0.2%</tspan></text>
-<circle cx="638.0" cy="112.0" r="4.5" fill="hsl(154, 25%, 55%)"/>
-<text x="647.0" y="116" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#d7d3cd">Other <tspan fill="#8a8680">0.1%</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="756" height="100" viewBox="0 0 756 100" role="img" aria-label="Languages across the four projects" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#c2b9ba">
+<text x="1" y="20" fill="#fff1de" font-weight="600">Languages across the four projects</text>
+<rect x="3.00" y="39" width="355.73" height="10" fill="#ffce8b"><title>Swift 47.4% (962956 bytes)</title></rect>
+<circle cx="8" cy="74" r="5" fill="#ffce8b"/>
+<text x="21" y="79">Swift 47.4%</text>
+<rect x="358.73" y="39" width="316.92" height="10" fill="#f69b71"><title>Rust 42.3% (857904 bytes)</title></rect>
+<circle cx="197" cy="74" r="5" fill="#f69b71"/>
+<text x="210" y="79">Rust 42.3%</text>
+<rect x="675.65" y="39" width="60.48" height="10" fill="#ce7164"><title>Python 8.1% (163722 bytes)</title></rect>
+<circle cx="386" cy="74" r="5" fill="#ce7164"/>
+<text x="399" y="79">Python 8.1%</text>
+<rect x="736.13" y="39" width="16.87" height="10" fill="#844958"><title>Other 2.2% (45663 bytes)</title></rect>
+<circle cx="575" cy="74" r="5" fill="#844958"/>
+<text x="588" y="79">Other 2.2%</text>
 </svg>
