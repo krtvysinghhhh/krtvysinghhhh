@@ -35,6 +35,6 @@ I build AI infrastructure, programming tools and native apps for Apple platforms
 - **Hawk**: Swift 98%, Shell 2%
 - **Esprit**: Rust 95%, Shell 2%, PowerShell 2%
 
-<sub>Based on GitHub language byte counts · Updated 31 Dec 2026 UTC</sub>
+<sub>Based on GitHub language byte counts · Updated 01 Jan 2027 UTC</sub>
 
 </details>
