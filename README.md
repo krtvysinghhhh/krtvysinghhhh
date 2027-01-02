@@ -30,11 +30,11 @@ I build AI infrastructure, programming tools and native apps for Apple platforms
 
 #### Top languages by project
 
-- **Mars**: Rust 50%, Swift 38%, Python 11%
+- **Mars**: Rust 48%, Swift 41%, Python 8%
 - **Fleon**: Rust 62%, Python 33%, JavaScript 3%
 - **Hawk**: Swift 98%, Shell 2%
 - **Esprit**: Rust 95%, Shell 2%, PowerShell 2%
 
-<sub>Based on GitHub language byte counts · Updated 01 Jan 2027 UTC</sub>
+<sub>Based on GitHub language byte counts · Updated 02 Jan 2027 UTC</sub>
 
 </details>

@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="756" height="100" viewBox="0 0 756 100" role="img" aria-label="Languages across the four projects" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14" fill="#63535a">
 <text x="1" y="20" fill="#322530" font-weight="600">Languages across the four projects</text>
-<rect x="3.00" y="39" width="355.73" height="10" fill="#783751"><title>Swift 47.4% (962956 bytes)</title></rect>
+<rect x="3.00" y="39" width="340.17" height="10" fill="#783751"><title>Swift 45.4% (1728157 bytes)</title></rect>
 <circle cx="8" cy="74" r="5" fill="#783751"/>
-<text x="21" y="79">Swift 47.4%</text>
-<rect x="358.73" y="39" width="316.92" height="10" fill="#be5450"><title>Rust 42.3% (857904 bytes)</title></rect>
+<text x="21" y="79">Swift 45.4%</text>
+<rect x="343.17" y="39" width="335.87" height="10" fill="#be5450"><title>Rust 44.8% (1706350 bytes)</title></rect>
 <circle cx="197" cy="74" r="5" fill="#be5450"/>
-<text x="210" y="79">Rust 42.3%</text>
-<rect x="675.65" y="39" width="60.48" height="10" fill="#eb8863"><title>Python 8.1% (163722 bytes)</title></rect>
+<text x="210" y="79">Rust 44.8%</text>
+<rect x="679.04" y="39" width="54.70" height="10" fill="#eb8863"><title>Python 7.3% (277915 bytes)</title></rect>
 <circle cx="386" cy="74" r="5" fill="#eb8863"/>
-<text x="399" y="79">Python 8.1%</text>
-<rect x="736.13" y="39" width="16.87" height="10" fill="#ffc78c"><title>Other 2.2% (45663 bytes)</title></rect>
+<text x="399" y="79">Python 7.3%</text>
+<rect x="733.74" y="39" width="19.26" height="10" fill="#ffc78c"><title>Other 2.6% (97822 bytes)</title></rect>
 <circle cx="575" cy="74" r="5" fill="#ffc78c"/>
-<text x="588" y="79">Other 2.2%</text>
+<text x="588" y="79">Other 2.6%</text>
 </svg>
